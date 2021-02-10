@@ -1,1 +1,7 @@
-Welcome to the collect-data-from-scratch wiki!
+데이터 수집을 위한 시스템 구성 과정을 정리합니다.
+
+## 목차
+
+* [[도커 이미지 생성하기|Build Docker Images]]
+* [[로컬 환경에서 테스트하기|Test All Things on the Local Environment]]
+
