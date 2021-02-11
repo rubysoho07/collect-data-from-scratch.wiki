@@ -73,7 +73,7 @@ message 2
 외부에서 접속할 경로를 알아보기 위해, 다음 명령으로 주소를 확인합니다. 
 
 ```shell script
-kubectl --kubeconfig $KUBE_CONFIG get ingress
+kubectl get ingress
 NAME                          HOSTS   ADDRESS                                     PORTS   AGE
 cdfs-kafka-producer-ingress   *       (URL of LB managed by Ingress Controller)   80      13s
 ```
