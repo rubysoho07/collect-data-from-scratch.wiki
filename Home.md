@@ -4,6 +4,7 @@
 
 * [[도커 이미지 생성하기|Build Docker Images]]
 * [[로컬 환경에서 테스트하기|Test All Things on the Local Environment]]
+* [[Kubernetes 클러스터에서 테스트하기|Test All Things on Kubernetes Cluster]]
 
 ## 참고자료
 
